@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Herbal Garden",
+  "description": "An interactive educational platform to explore medicinal plants in a virtual environment with procedural 3D elements, detailed herbal descriptions, guided tours, growth stages, global search/filtering, and a Virtual AI Herbalist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
